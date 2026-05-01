@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/djplug/static/js/main.b61f4f33.js",
+    "index.html": "/djplug/index.html",
+    "main.b61f4f33.js.map": "/djplug/static/js/main.b61f4f33.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.b61f4f33.js"
+  ]
+}
